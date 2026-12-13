@@ -1,0 +1,4 @@
+Dateien, die nicht in dieser ZIP-Datei enthalten sind, weil sie nicht gefunden werden konnten:
+- outputs/koch-app/index.html
+
+Um eine Datei aus dieser Liste zu erhalten, bitte Claude, sie im ursprünglichen Chat neu zu erstellen.
