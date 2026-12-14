@@ -1,6 +1,172 @@
 {
  "plan": {},
- "shop": [],
+ "shop": [
+  {
+   "id": "a1dnzf0x",
+   "k": "1 el sriracha oder chiliöl",
+   "u": "",
+   "q": 0,
+   "n": "Optional: 1 EL Sriracha oder Chiliöl",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "a13nso8m",
+   "k": "1 el vegane pilzsoße",
+   "u": "",
+   "q": 0,
+   "n": "Optional: 1 EL vegane Pilzsoße",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "aftt3i1",
+   "k": "dunkle sojasauce (alternativ",
+   "u": "el",
+   "q": 1,
+   "n": "dunkle Sojasauce (alternativ",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "a18wpj2e",
+   "k": "frisch geriebener ingwer",
+   "u": "tl",
+   "q": 1,
+   "n": "frisch geriebener Ingwer",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "ak0u5oi",
+   "k": "frühlingszwiebeln",
+   "u": "",
+   "q": 2,
+   "n": "Frühlingszwiebeln (in Ringe oder Streifen)",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "alwemk1",
+   "k": "gebratener tofu oder veganes hähnchen",
+   "u": "",
+   "q": 0,
+   "n": "Optional: gebratener Tofu oder veganes Hähnchen",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "a13kn8we",
+   "k": "helle sojasauce",
+   "u": "el",
+   "q": 3,
+   "n": "helle Sojasauce",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "a16ju6z9",
+   "k": "helle sojasauce mehr)",
+   "u": "el",
+   "q": 1,
+   "n": "helle Sojasauce mehr)",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "am53myz",
+   "k": "karotte",
+   "u": "",
+   "q": 1,
+   "n": "Karotte (in feine Streifen)",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "ab80m72",
+   "k": "knoblauchzehen",
+   "u": "",
+   "q": 2,
+   "n": "Knoblauchzehen (gerieben)",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "a1ff187i",
+   "k": "pak choi",
+   "u": "",
+   "q": 1,
+   "n": "Pak Choi",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "a1cbprpo",
+   "k": "reisessig oder limettensaft",
+   "u": "el",
+   "q": 1,
+   "n": "Reisessig oder Limettensaft",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "ak09r7p",
+   "k": "rote paprika",
+   "u": "",
+   "q": 1,
+   "n": "rote Paprika (in Streifen)",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "ayd3zua",
+   "k": "schnellkochnudeln oder mie-nudeln",
+   "u": "g",
+   "q": 200,
+   "n": "Schnellkochnudeln oder Mie-Nudeln",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  },
+  {
+   "id": "aqslnxu",
+   "k": "sesamöl",
+   "u": "tl",
+   "q": 1,
+   "n": "Sesamöl",
+   "a": 0,
+   "done": false,
+   "note": "",
+   "m": 1
+  }
+ ],
  "pantry": [],
  "staples": [
   "salz",
