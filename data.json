@@ -10,7 +10,188 @@
    ]
   }
  },
- "shop": [],
+ "shop": [
+  {
+   "id": "a8n17oe",
+   "k": "agavendicksaft",
+   "u": "tl",
+   "q": 1,
+   "n": "Agavendicksaft",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a9e12i8",
+   "k": "beilage reis oder mie nudeln",
+   "u": "",
+   "q": 0,
+   "n": "Beilage Reis oder Mie Nudeln",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a8w0kq4",
+   "k": "brokkoli",
+   "u": "",
+   "q": 1,
+   "n": "Brokkoli",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "aebupmk",
+   "k": "frühlingszwiebeln in ringen",
+   "u": "",
+   "q": 0,
+   "n": "Frühlingszwiebeln in Ringen",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a14tjblo",
+   "k": "gemüsebrühe",
+   "u": "ml",
+   "q": 300,
+   "n": "Gemüsebrühe",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a151mujb",
+   "k": "gerösteter sesam",
+   "u": "",
+   "q": 0,
+   "n": "Gerösteter Sesam",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "al8k3ww",
+   "k": "ingwer fein gerieben",
+   "u": "tl",
+   "q": 1,
+   "n": "Ingwer fein gerieben",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "am53myz",
+   "k": "karotte",
+   "u": "",
+   "q": 1,
+   "n": "große Karotte",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a939bnl",
+   "k": "knoblauchzehe fein gerieben",
+   "u": "",
+   "q": 1,
+   "n": "Knoblauchzehe fein gerieben",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "apfia5y",
+   "k": "reisessig",
+   "u": "el",
+   "q": 1,
+   "n": "Reisessig",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "ak09r7p",
+   "k": "rote paprika",
+   "u": "",
+   "q": 1,
+   "n": "rote Paprika",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "avyc8jj",
+   "k": "rote zwiebel",
+   "u": "",
+   "q": 1,
+   "n": "große rote Zwiebel",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "aqslnxu",
+   "k": "sesamöl",
+   "u": "tl",
+   "q": 1,
+   "n": "Sesamöl",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "ah5hzcb",
+   "k": "soja chunks trocken",
+   "u": "g",
+   "q": 100,
+   "n": "Soja Chunks trocken",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a183dr8m",
+   "k": "sojasauce",
+   "u": "el",
+   "q": 4,
+   "n": "Sojasauce",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "a1qc2jl3",
+   "k": "speisestärke",
+   "u": "tl",
+   "q": 1,
+   "n": "Speisestärke",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "afo5vt",
+   "k": "sriracha oder 1 tl chiliöl",
+   "u": "el",
+   "q": 1,
+   "n": "Sriracha oder 1 TL Chiliöl",
+   "a": 1,
+   "done": false,
+   "note": ""
+  },
+  {
+   "id": "axxr6bj",
+   "k": "tomate",
+   "u": "",
+   "q": 1,
+   "n": "große Tomate",
+   "a": 1,
+   "done": false,
+   "note": ""
+  }
+ ],
  "pantry": [],
  "staples": [
   "salz",
